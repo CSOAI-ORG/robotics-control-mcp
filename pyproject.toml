@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "robotics-control-mcp"
-version = "1.0.7"
+version = "1.0.8"
 readme = "README.md"
 description = "Robotics Control MCP server. Tools: list devices, send command, read sensor. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+robotics-control-mcp = "server:main"
 robotics_control_mcp = "server:main"
